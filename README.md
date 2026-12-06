@@ -1,0 +1,8 @@
+# Insane Potatoes (WIP)
+
+A deadly serious industrial tech mod for Minecraft. Tiers, multiblocks, reactors... and it's all potatoes.
+
+## Licensing
+
+- Source code is licensed under the MIT License. See [LICENSE](LICENSE).
+- The logo and icon are **All Rights Reserved** and are not covered by the MIT License. Reuse, modification, redistribution, or other use requires permission from their creator. See [ARTWORK-LICENSE.md](ARTWORK-LICENSE.md).

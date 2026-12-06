@@ -1,8 +1,11 @@
 package com.qwe0412.insanepotatoes.item;
 
 import com.qwe0412.insanepotatoes.InsanePotatoes;
+import net.minecraft.core.component.DataComponents;
+import net.minecraft.network.chat.Component;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
@@ -18,7 +21,13 @@ public class ModItems {
                                         .nutrition(2)
                                         .saturationModifier(0.3f)
                                         .build()
-                    )
+                            ).component(
+                                    DataComponents.ITEM_NAME,
+                                    Component.translatable(
+                                            "item.insane_potatoes.grated",
+                                            Component.translatable(Items.POTATO.getDescriptionId())
+                                    )
+                            )
             )
     );
 }

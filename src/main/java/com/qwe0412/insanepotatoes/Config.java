@@ -1,0 +1,13 @@
+package com.qwe0412.insanepotatoes;
+
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.fml.event.config.ModConfigEvent;
+
+@EventBusSubscriber(modid = InsanePotatoes.MODID)
+public class Config {
+
+    @SubscribeEvent
+    static void onLoad(final ModConfigEvent event) {
+    }
+}

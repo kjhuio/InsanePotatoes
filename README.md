@@ -1,4 +1,4 @@
-#![Insane Potatoes (WIP)](src\main\resources\arr\logo.png)
+#![Insane Potatoes (WIP)](https://github.com/kjhuio/InsanePotatoes/blob/master/src/main/resources/arr/logo.png)
 A deadly serious industrial tech mod for Minecraft. Tiers, multiblocks, reactors... and it's all potatoes.
 
 ## Licensing

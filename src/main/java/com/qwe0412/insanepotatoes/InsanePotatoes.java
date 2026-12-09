@@ -1,5 +1,6 @@
 package com.qwe0412.insanepotatoes;
 
+import com.qwe0412.insanepotatoes.item.ModGratedItems;
 import com.qwe0412.insanepotatoes.item.ModItems;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -16,7 +17,8 @@ public class InsanePotatoes {
     public InsanePotatoes(IEventBus modEventBus, ModContainer modContainer) {
         modEventBus.addListener(this::commonSetup);
 
-        ModItems.ITEMS.register(modEventBus);
+        ModItems.register(modEventBus);
+        ModGratedItems.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
     }

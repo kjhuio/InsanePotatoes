@@ -13,6 +13,7 @@ public class ModItemModelProvider extends ItemModelProvider {
 
     @Override
     protected void registerModels() {
-        basicItem(ModGratedItems.GRATED_POTATO.get());
+        // textures/item/grated_<id>.png が品種の数だけ必要
+        ModGratedItems.ITEMS.getEntries().forEach(item -> basicItem(item.get()));
     }
 }

@@ -1,5 +1,6 @@
 package com.qwe0412.insanepotatoes;
 
+import com.qwe0412.insanepotatoes.item.ModCreativeModeTabs;
 import com.qwe0412.insanepotatoes.item.ModGratedItems;
 import com.qwe0412.insanepotatoes.item.ModItems;
 import net.neoforged.bus.api.IEventBus;
@@ -19,6 +20,7 @@ public class InsanePotatoes {
 
         ModItems.register(modEventBus);
         ModGratedItems.register(modEventBus);
+        ModCreativeModeTabs.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
     }

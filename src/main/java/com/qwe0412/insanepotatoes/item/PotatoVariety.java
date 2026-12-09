@@ -1,5 +1,7 @@
 package com.qwe0412.insanepotatoes.item;
 
+import com.qwe0412.insanepotatoes.InsanePotatoes;
+
 public enum PotatoVariety {
     POTATO        (0, "potato", "item.minecraft.potato", null, null),
     DEJIMA        (1, "dejima",         null, "デジマ",           "Dejima");
@@ -24,5 +26,20 @@ public enum PotatoVariety {
         this.vanillakey = vanillakey;
         ja_jp = jaJp;
         en_us = enUs;
+    }
+
+    /** バニラの翻訳キーを流用する品種（T0 のジャガイモ）か。 */
+    public boolean isVanilla() {
+        return vanillakey != null;
+    }
+
+    /** 品種名の翻訳キー。バニラ流用ならバニラのキー、自作なら variety.<modid>.<id>。 */
+    public String nameKey() {
+        return isVanilla() ? vanillakey : "variety." + InsanePotatoes.MODID + "." + id;
+    }
+
+    /** 最終ティア（ソラナム）。名前に虹色の INSANE! が付く。 */
+    public boolean isInsane() {
+        return tier >= 8;
     }
 }
